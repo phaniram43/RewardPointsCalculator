@@ -1,6 +1,6 @@
 package com.rewards.points.service;
 
-import com.rewards.points.Repository.TransactionRepository;
+import com.rewards.points.repository.TransactionRepository;
 import com.rewards.points.exception.RewardProcessException;
 import com.rewards.points.model.Customer;
 import com.rewards.points.model.CustomerRewardResponse;

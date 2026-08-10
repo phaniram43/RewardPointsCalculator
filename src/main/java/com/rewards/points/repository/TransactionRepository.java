@@ -1,4 +1,4 @@
-package com.rewards.points.Repository;
+package com.rewards.points.repository;
 
 import com.rewards.points.model.Transaction;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -9,9 +9,6 @@ import java.util.List;
 
 @Repository
 public interface TransactionRepository extends JpaRepository<Transaction, String> {
-
-    @Query("SELECT t FROM Transaction t JOIN FETCH t.customer")
-    List<Transaction> findAllWithCustomers();
-
+    
     Transaction findByTransactionId(String transactionId);
 }
