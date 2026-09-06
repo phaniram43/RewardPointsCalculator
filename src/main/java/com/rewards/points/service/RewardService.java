@@ -6,7 +6,6 @@ import com.rewards.points.model.CustomerRewardResponse;
 import com.rewards.points.model.CustomerRewards;
 import com.rewards.points.model.Transaction;
 import com.rewards.points.model.TransactionRequest;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
@@ -16,8 +15,12 @@ import java.util.stream.Collectors;
 @Service
 public class RewardService {
 
-    @Autowired
     private TransactionRepository transactionRepository;
+
+    public RewardService(TransactionRepository transactionRepository)
+    {
+        this.transactionRepository = transactionRepository;
+    }
     /**
      * Fetches and calculates reward points for all customers based on their transactions.
      *

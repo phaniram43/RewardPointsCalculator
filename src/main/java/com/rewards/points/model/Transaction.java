@@ -1,7 +1,10 @@
 package com.rewards.points.model;
 
-import com.rewards.points.model.Customer;
-import jakarta.persistence.*;
+import jakarta.persistence.Id;
+import jakarta.persistence.Entity;
+import jakarta.persistence.ManyToOne;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.Table;
 
 import java.time.LocalDate;
 

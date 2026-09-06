@@ -3,9 +3,7 @@ package com.rewards.points.controller;
 import com.rewards.points.model.TransactionRequest;
 import com.rewards.points.service.RewardService;
 import com.rewards.points.model.CustomerRewardResponse;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -18,8 +16,12 @@ import java.util.List;
 @RequestMapping("/api/rewards")
 public class RewardController {
 
-    @Autowired
     private RewardService rewardService;
+
+    public RewardController(RewardService rewardService)
+    {
+        this.rewardService = rewardService;
+    }
 
     /**
      * REST Controller for handling customer reward-related APIs.

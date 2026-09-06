@@ -1,6 +1,5 @@
 package com.rewards.points.model;
 
-import java.util.List;
 import java.util.Map;
 
 public class CustomerRewards {

@@ -1,7 +1,5 @@
 package com.rewards.points.model;
 
-
-
 public class TransactionRequest {
 
     private String transactionId;
@@ -14,7 +12,4 @@ public class TransactionRequest {
         this.transactionId = transactionId;
     }
 
-
-    public TransactionRequest() {
-    }
 }
